@@ -1,0 +1,67 @@
+{
+  "transactions": [
+    {
+      "id": "35127eb0-fc96-4cc2-a6d3-93acc079c0af",
+      "type": "income",
+      "category": "Salary",
+      "amount": 50000,
+      "date": "2025-08-18"
+    },
+    {
+      "id": "7d76e463-1d25-4e38-888c-565f1ce1f336",
+      "type": "income",
+      "category": "salary",
+      "amount": 100000,
+      "date": "2025-08-18"
+    },
+    {
+      "id": "06b35bc2-e75b-47ed-a8d4-6863f5097fbb",
+      "type": "expense",
+      "category": "food",
+      "amount": 2000,
+      "date": "2025-08-19"
+    },
+    {
+      "id": "206b1480-c652-4c22-bc76-f69d35206911",
+      "type": "expense",
+      "category": "salary",
+      "amount": 20000,
+      "date": "2025-08-19"
+    },
+    {
+      "id": "5e8b4698-798f-4fb1-acbb-816229d07b33",
+      "type": "income",
+      "category": "salary",
+      "amount": 500000,
+      "date": "2025-01-08"
+    },
+    {
+      "id": "83367883-7979-4506-bbc5-17f9b9cffb3d",
+      "type": "expense",
+      "category": "Rent",
+      "amount": 15000,
+      "date": "2025-03-03"
+    },
+    {
+      "id": "4e11d11f-3021-4470-8b95-ebbb3e0dd190",
+      "type": "expense",
+      "category": "Groceries",
+      "amount": 9000,
+      "date": "2025-08-08"
+    },
+    {
+      "id": "f3d2bbe7-fd6a-4167-bf91-eff3f541af7f",
+      "type": "expense",
+      "category": "Transport",
+      "amount": 3000,
+      "date": "2025-08-10"
+    },
+    {
+      "id": "c114c7e2-51be-45c9-9e9d-1a51ffd5515c",
+      "type": "income",
+      "category": "Freelance",
+      "amount": 12000,
+      "date": "2025-08-07"
+    }
+  ]
+}
